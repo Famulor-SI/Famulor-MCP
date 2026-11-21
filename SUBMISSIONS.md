@@ -91,7 +91,7 @@ PR an https://github.com/NousResearch/hermes-agent — neue Datei `optional-mcps
 
 ```yaml
 manifest_version: 1
-source: https://github.com/bekservice/Famulor-MCP
+source: https://github.com/Famulor-SI/Famulor-MCP
 transport:
   url: https://app.famulor.io/mcp
   auth: oauth

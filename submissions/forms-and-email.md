@@ -9,13 +9,13 @@
 
 ## cursor.directory (https://cursor.directory/plugins/new)
 
-- Mit GitHub einloggen → Repo-URL: `https://github.com/bekservice/Famulor-MCP`
+- Mit GitHub einloggen → Repo-URL: `https://github.com/Famulor-SI/Famulor-MCP`
 
 ## mcp.so (https://mcp.so/submit)
 
 - Type: MCP Server
 - Name: Famulor
-- URL: https://github.com/bekservice/Famulor-MCP
+- URL: https://github.com/Famulor-SI/Famulor-MCP
 - Server Config:
   ```json
   { "mcpServers": { "famulor": { "type": "http", "url": "https://app.famulor.io/mcp" } } }
@@ -23,12 +23,12 @@
 
 ## PulseMCP (https://www.pulsemcp.com/submit)
 
-- Name: Famulor · URL: https://github.com/bekservice/Famulor-MCP
+- Name: Famulor · URL: https://github.com/Famulor-SI/Famulor-MCP
 - Description: AI voice agents — assistants, calls, campaigns, leads, knowledge bases, WhatsApp, SMS & SIP trunks.
 
 ## mcpservers.org (https://mcpservers.org/submit)
 
-- Name: Famulor · Link: https://github.com/bekservice/Famulor-MCP
+- Name: Famulor · Link: https://github.com/Famulor-SI/Famulor-MCP
 - Category: Communication · Contact: info@bekservice.de
 
 ## MCP Market (https://mcpmarket.com/submit)
@@ -47,7 +47,7 @@ Subject: MCP Registry listing request — Famulor (io.famulor/famulor-mcp)
 >
 > - Official registry entry: io.famulor/famulor-mcp (registry.modelcontextprotocol.io)
 > - Remote endpoint: https://app.famulor.io/mcp (streamable HTTP, OAuth 2.1 + PKCE)
-> - Source: https://github.com/bekservice/Famulor-MCP
+> - Source: https://github.com/Famulor-SI/Famulor-MCP
 > - Docs: https://docs.famulor.io
 >
 > Happy to provide a test account for review.

@@ -6,7 +6,7 @@ Logo anhängen: `submissions/famulor-logo-400.png` (512×512 PNG; offizielles Fa
 ---
 
 **GitHub Repo URL:**
-https://github.com/bekservice/Famulor-MCP
+https://github.com/Famulor-SI/Famulor-MCP
 
 **Logo:** (attach famulor-logo-400.png)
 

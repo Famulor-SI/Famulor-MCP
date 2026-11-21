@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bekservice/Famulor-MCP">
-    <img src="https://img.shields.io/badge/GitHub-bekservice%2FFamulor--MCP-181717?logo=github" alt="GitHub" />
+  <a href="https://github.com/Famulor-SI/Famulor-MCP">
+    <img src="https://img.shields.io/badge/GitHub-Famulor--SI%2FFamulor--MCP-181717?logo=github" alt="GitHub" />
   </a>
   <a href="https://www.famulor.io">
     <img src="https://img.shields.io/badge/Famulor-voice%20agents-29C5F6" alt="Famulor" />

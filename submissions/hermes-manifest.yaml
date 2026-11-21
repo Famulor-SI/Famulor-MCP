@@ -8,7 +8,7 @@ display_name: Famulor
 description: >
   AI voice agent platform. Create phone assistants, make calls, run outbound
   campaigns, manage leads, knowledge bases (RAG), WhatsApp, SMS and SIP trunks.
-source: https://github.com/bekservice/Famulor-MCP
+source: https://github.com/Famulor-SI/Famulor-MCP
 homepage: https://www.famulor.io
 transport:
   url: https://app.famulor.io/mcp
