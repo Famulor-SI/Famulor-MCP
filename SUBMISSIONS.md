@@ -33,7 +33,7 @@ mcp-publisher login dns --domain famulor.io --private-key $(openssl pkey -in mcp
 mcp-publisher publish
 
 # Verify:
-curl https://registry.modelcontextprotocol.io/servers/io.famulor/famulor-mcp
+curl -fsS 'https://registry.modelcontextprotocol.io/v0.1/servers/io.famulor%2Ffamulor-mcp/versions/latest'
 ```
 
 Einfachere Alternative ohne DNS: Namespace `io.github.bekservice/famulor-mcp` + `mcp-publisher login github` (dann `name` in server.json entsprechend ändern).

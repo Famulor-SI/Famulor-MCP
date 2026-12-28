@@ -36,6 +36,10 @@
 
 ---
 
+## Choose the right Famulor tool
+
+This repository is the connection guide for the **hosted** Famulor MCP endpoint. It does not contain a server to deploy locally. Use [Famulor Skill](https://github.com/Famulor-SI/Famulor-Skill) to design and test a prompt without connecting a workspace, or the [Cursor read-only plugin](https://github.com/Famulor-SI/Famulor-MCP-Plugin) to review assistant settings and history. For a first check with the hosted connection, list your assistants before trying actions that change a workspace.
+
 ## Setup
 
 Add the server in your client, then sign in to Famulor and approve the requested
