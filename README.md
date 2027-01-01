@@ -227,6 +227,19 @@ Apply in-session with `/reload-mcp`.
 Add the server first, then complete the browser-based OAuth flow.
 </details>
 
+<details>
+<summary><b>Automatio</b></summary>
+
+**Integrations > MCP > Add by URL**
+
+```
+https://app.famulor.io/mcp
+```
+
+Name it `Famulor`, choose **Sign in with the provider**, then **Save and continue**
+and complete the browser-based OAuth flow.
+</details>
+
 ---
 
 ## What you can do
